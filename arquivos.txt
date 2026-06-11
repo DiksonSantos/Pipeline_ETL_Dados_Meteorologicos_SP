@@ -1,0 +1,342 @@
+.
+├── arquivos.txt
+├── config
+│   ├── Comandos_Basicos_PLSQL.odt
+│   ├── 'Instalando UV no Linux.txt'
+│   ├── airflow.cfg
+│   └── Configuracao_PostgreSQL_Docker.md
+├── data
+│   ├── temp_data.parquet
+│   └── weather.json
+├── logs
+│   ├── dag_processor
+│   │   ├── 2026-06-07
+│   │   │   ├── dags-folder
+│   │   │   │   └── weather_dag.py.log
+│   │   │   └── example_dags
+│   │   │       ├── standard
+│   │   │       │   ├── example_branch_day_of_week_operator.py.log
+│   │   │       │   ├── example_trigger_controller_dag.py.log
+│   │   │       │   ├── example_sensor_decorator.py.log
+│   │   │       │   ├── example_python_operator.py.log
+│   │   │       │   ├── example_bash_operator.py.log
+│   │   │       │   ├── example_short_circuit_decorator.py.log
+│   │   │       │   ├── example_short_circuit_operator.py.log
+│   │   │       │   ├── example_branch_operator.py.log
+│   │   │       │   ├── example_python_decorator.py.log
+│   │   │       │   ├── example_hitl_operator.py.log
+│   │   │       │   ├── example_bash_decorator.py.log
+│   │   │       │   ├── example_branch_datetime_operator.py.log
+│   │   │       │   ├── example_sensors.py.log
+│   │   │       │   ├── example_external_task_child_deferrable.py.log
+│   │   │       │   ├── example_external_task_marker_dag.py.log
+│   │   │       │   ├── example_branch_operator_decorator.py.log
+│   │   │       │   ├── example_external_task_parent_deferrable.py.log
+│   │   │       │   └── example_latest_only.py.log
+│   │   │       ├── plugins
+│   │   │       │   ├── decreasing_priority_weight_strategy.py.log
+│   │   │       │   ├── workday.py.log
+│   │   │       │   ├── listener_plugin.py.log
+│   │   │       │   └── event_listener.py.log
+│   │   │       ├── example_time_delta_sensor_async.py.log
+│   │   │       ├── example_simplest_dag.py.log
+│   │   │       ├── example_task_group.py.log
+│   │   │       ├── example_local_kubernetes_executor.py.log
+│   │   │       ├── tutorial_dag.py.log
+│   │   │       ├── example_assets.py.log
+│   │   │       ├── example_params_ui_tutorial.py.log
+│   │   │       ├── example_skip_dag.py.log
+│   │   │       ├── tutorial_taskflow_api.py.log
+│   │   │       ├── example_asset_alias_with_no_taskflow.py.log
+│   │   │       ├── example_outlet_event_extra.py.log
+│   │   │       ├── example_task_group_decorator.py.log
+│   │   │       ├── example_dynamic_task_mapping.py.log
+│   │   │       ├── example_dynamic_task_mapping_with_no_taskflow_operators.py.log
+│   │   │       ├── example_dag_decorator.py.log
+│   │   │       ├── example_display_name.py.log
+│   │   │       ├── tutorial_objectstorage.py.log
+│   │   │       ├── example_branch_labels.py.log
+│   │   │       ├── example_setup_teardown_taskflow.py.log
+│   │   │       ├── example_trigger_target_dag.py.log
+│   │   │       ├── example_inlet_event_extra.py.log
+│   │   │       ├── example_nested_branch_dag.py.log
+│   │   │       ├── example_params_trigger_ui.py.log
+│   │   │       ├── example_xcom.py.log
+│   │   │       ├── example_custom_weight.py.log
+│   │   │       ├── example_asset_decorator.py.log
+│   │   │       ├── example_asset_with_watchers.py.log
+│   │   │       ├── example_asset_alias.py.log
+│   │   │       ├── example_kubernetes_executor.py.log
+│   │   │       ├── example_xcomargs.py.log
+│   │   │       ├── example_latest_only_with_trigger.py.log
+│   │   │       ├── example_branch_python_dop_operator_3.py.log
+│   │   │       ├── example_workday_timetable.py.log
+│   │   │       ├── tutorial.py.log
+│   │   │       ├── example_passing_params_via_test_command.py.log
+│   │   │       ├── example_complex.py.log
+│   │   │       ├── tutorial_taskflow_templates.py.log
+│   │   │       ├── example_setup_teardown.py.log
+│   │   │       └── tutorial_taskflow_api_virtualenv.py.log
+│   │   ├── 2026-06-09
+│   │   │   ├── dags-folder
+│   │   │   │   └── weather_dag.py.log
+│   │   │   └── example_dags
+│   │   │       ├── standard
+│   │   │       │   ├── example_branch_day_of_week_operator.py.log
+│   │   │       │   ├── example_trigger_controller_dag.py.log
+│   │   │       │   ├── example_sensor_decorator.py.log
+│   │   │       │   ├── example_python_operator.py.log
+│   │   │       │   ├── example_short_circuit_decorator.py.log
+│   │   │       │   ├── example_bash_operator.py.log
+│   │   │       │   ├── example_short_circuit_operator.py.log
+│   │   │       │   ├── example_branch_operator.py.log
+│   │   │       │   ├── example_hitl_operator.py.log
+│   │   │       │   ├── example_python_decorator.py.log
+│   │   │       │   ├── example_sensors.py.log
+│   │   │       │   ├── example_bash_decorator.py.log
+│   │   │       │   ├── example_external_task_child_deferrable.py.log
+│   │   │       │   ├── example_external_task_marker_dag.py.log
+│   │   │       │   ├── example_branch_operator_decorator.py.log
+│   │   │       │   ├── example_branch_datetime_operator.py.log
+│   │   │       │   ├── example_external_task_parent_deferrable.py.log
+│   │   │       │   └── example_latest_only.py.log
+│   │   │       ├── plugins
+│   │   │       │   ├── workday.py.log
+│   │   │       │   ├── event_listener.py.log
+│   │   │       │   ├── decreasing_priority_weight_strategy.py.log
+│   │   │       │   └── listener_plugin.py.log
+│   │   │       ├── example_simplest_dag.py.log
+│   │   │       ├── example_time_delta_sensor_async.py.log
+│   │   │       ├── example_task_group.py.log
+│   │   │       ├── example_local_kubernetes_executor.py.log
+│   │   │       ├── example_assets.py.log
+│   │   │       ├── tutorial_dag.py.log
+│   │   │       ├── example_params_ui_tutorial.py.log
+│   │   │       ├── example_skip_dag.py.log
+│   │   │       ├── example_asset_alias_with_no_taskflow.py.log
+│   │   │       ├── tutorial_taskflow_api.py.log
+│   │   │       ├── example_outlet_event_extra.py.log
+│   │   │       ├── example_task_group_decorator.py.log
+│   │   │       ├── example_dynamic_task_mapping.py.log
+│   │   │       ├── example_dynamic_task_mapping_with_no_taskflow_operators.py.log
+│   │   │       ├── example_display_name.py.log
+│   │   │       ├── tutorial_objectstorage.py.log
+│   │   │       ├── example_dag_decorator.py.log
+│   │   │       ├── example_branch_labels.py.log
+│   │   │       ├── example_trigger_target_dag.py.log
+│   │   │       ├── example_setup_teardown_taskflow.py.log
+│   │   │       ├── example_inlet_event_extra.py.log
+│   │   │       ├── example_nested_branch_dag.py.log
+│   │   │       ├── example_xcom.py.log
+│   │   │       ├── example_params_trigger_ui.py.log
+│   │   │       ├── example_custom_weight.py.log
+│   │   │       ├── example_asset_decorator.py.log
+│   │   │       ├── example_asset_with_watchers.py.log
+│   │   │       ├── example_asset_alias.py.log
+│   │   │       ├── example_kubernetes_executor.py.log
+│   │   │       ├── example_xcomargs.py.log
+│   │   │       ├── example_latest_only_with_trigger.py.log
+│   │   │       ├── example_workday_timetable.py.log
+│   │   │       ├── example_branch_python_dop_operator_3.py.log
+│   │   │       ├── example_passing_params_via_test_command.py.log
+│   │   │       ├── tutorial.py.log
+│   │   │       ├── example_complex.py.log
+│   │   │       ├── example_setup_teardown.py.log
+│   │   │       ├── tutorial_taskflow_templates.py.log
+│   │   │       └── tutorial_taskflow_api_virtualenv.py.log
+│   │   └── 2026-06-06
+│   │       ├── dags-folder
+│   │       │   └── weather_dag.py.log
+│   │       └── example_dags
+│   │           ├── standard
+│   │           │   ├── example_branch_day_of_week_operator.py.log
+│   │           │   ├── example_trigger_controller_dag.py.log
+│   │           │   ├── example_sensor_decorator.py.log
+│   │           │   ├── example_python_operator.py.log
+│   │           │   ├── example_short_circuit_decorator.py.log
+│   │           │   ├── example_bash_operator.py.log
+│   │           │   ├── example_short_circuit_operator.py.log
+│   │           │   ├── example_branch_operator.py.log
+│   │           │   ├── example_python_decorator.py.log
+│   │           │   ├── example_hitl_operator.py.log
+│   │           │   ├── example_bash_decorator.py.log
+│   │           │   ├── example_sensors.py.log
+│   │           │   ├── example_external_task_child_deferrable.py.log
+│   │           │   ├── example_external_task_marker_dag.py.log
+│   │           │   ├── example_branch_datetime_operator.py.log
+│   │           │   ├── example_branch_operator_decorator.py.log
+│   │           │   ├── example_external_task_parent_deferrable.py.log
+│   │           │   └── example_latest_only.py.log
+│   │           ├── plugins
+│   │           │   ├── workday.py.log
+│   │           │   ├── decreasing_priority_weight_strategy.py.log
+│   │           │   ├── event_listener.py.log
+│   │           │   └── listener_plugin.py.log
+│   │           ├── example_simplest_dag.py.log
+│   │           ├── example_time_delta_sensor_async.py.log
+│   │           ├── example_task_group.py.log
+│   │           ├── example_local_kubernetes_executor.py.log
+│   │           ├── tutorial_dag.py.log
+│   │           ├── example_assets.py.log
+│   │           ├── example_params_ui_tutorial.py.log
+│   │           ├── example_skip_dag.py.log
+│   │           ├── example_asset_alias_with_no_taskflow.py.log
+│   │           ├── tutorial_taskflow_api.py.log
+│   │           ├── example_outlet_event_extra.py.log
+│   │           ├── example_task_group_decorator.py.log
+│   │           ├── example_dynamic_task_mapping_with_no_taskflow_operators.py.log
+│   │           ├── example_dynamic_task_mapping.py.log
+│   │           ├── example_dag_decorator.py.log
+│   │           ├── example_display_name.py.log
+│   │           ├── tutorial_objectstorage.py.log
+│   │           ├── example_branch_labels.py.log
+│   │           ├── example_trigger_target_dag.py.log
+│   │           ├── example_setup_teardown_taskflow.py.log
+│   │           ├── example_inlet_event_extra.py.log
+│   │           ├── example_nested_branch_dag.py.log
+│   │           ├── example_params_trigger_ui.py.log
+│   │           ├── example_xcom.py.log
+│   │           ├── example_custom_weight.py.log
+│   │           ├── example_asset_decorator.py.log
+│   │           ├── example_asset_with_watchers.py.log
+│   │           ├── example_kubernetes_executor.py.log
+│   │           ├── example_asset_alias.py.log
+│   │           ├── example_xcomargs.py.log
+│   │           ├── example_latest_only_with_trigger.py.log
+│   │           ├── example_branch_python_dop_operator_3.py.log
+│   │           ├── example_workday_timetable.py.log
+│   │           ├── example_passing_params_via_test_command.py.log
+│   │           ├── tutorial.py.log
+│   │           ├── example_complex.py.log
+│   │           ├── example_setup_teardown.py.log
+│   │           ├── tutorial_taskflow_templates.py.log
+│   │           └── tutorial_taskflow_api_virtualenv.py.log
+│   └── dag_id=Dag_weather_pipeline
+│       ├── run_id=scheduled__2026-06-09T15:00:00+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=2.log
+│       │   │   ├── attempt=1.log
+│       │   │   └── attempt=3.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=manual__2026-06-09T18:04:11.797775+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   └── attempt=1.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=scheduled__2026-06-09T17:00:00+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=1.log
+│       │   │   ├── attempt=2.log
+│       │   │   └── attempt=3.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=manual__2026-06-09T17:28:48.960097+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=2.log
+│       │   │   ├── attempt=3.log
+│       │   │   └── attempt=1.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=manual__2026-06-09T17:52:08.500526+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=2.log
+│       │   │   ├── attempt=1.log
+│       │   │   └── attempt=3.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=scheduled__2026-06-09T18:00:00+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=2.log
+│       │   │   └── attempt=1.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=manual__2026-06-09T17:21:56.582813+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=2.log
+│       │   │   ├── attempt=1.log
+│       │   │   └── attempt=3.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=scheduled__2026-06-09T14:00:00+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=2.log
+│       │   │   ├── attempt=1.log
+│       │   │   └── attempt=3.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=scheduled__2026-06-09T19:00:00+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   └── attempt=1.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=scheduled__2026-06-09T16:00:00+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=load
+│       │   │   ├── attempt=2.log
+│       │   │   ├── attempt=1.log
+│       │   │   └── attempt=3.log
+│       │   └── task_id=transform
+│       │       └── attempt=1.log
+│       ├── run_id=manual__2026-06-09T19:06:55.198692+00:00
+│       │   ├── task_id=extract
+│       │   │   └── attempt=1.log
+│       │   ├── task_id=transform
+│       │   │   └── attempt=1.log
+│       │   └── task_id=load
+│       │       └── attempt=1.log
+│       └── run_id=manual__2026-06-09T17:26:31.303232+00:00
+│           ├── task_id=extract
+│           │   └── attempt=1.log
+│           ├── task_id=load
+│           │   ├── attempt=2.log
+│           │   ├── attempt=1.log
+│           │   └── attempt=3.log
+│           └── task_id=transform
+│               └── attempt=1.log
+├── dags
+│   ├── __pycache__
+│   │   └── weather_dag.cpython-312.pyc
+│   └── weather_dag.py
+├── notebooks
+│   └── analysis_data.ipynb
+├── src
+│   ├── __pycache__
+│   │   ├── transform_data.cpython-312.pyc
+│   │   ├── load_data.cpython-312.pyc
+│   │   ├── load_data.cpython-313.pyc
+│   │   ├── transform_data.cpython-313.pyc
+│   │   ├── extract_data.cpython-312.pyc
+│   │   └── extract_data.cpython-313.pyc
+│   ├── extract_data.py
+│   ├── load_data.py
+│   └── transform_data.py
+├── Comandos_Docker.png
+├── main.py
+├── 'VISUALIZAR O BANCO USANDO PGADMIN.txt'
+├── n.save
+├── uv.lock
+├── docker-compose.yaml
+├── pyproject.toml
+├── weather_pipeline.code-workspace
+├── README.md
+└── plugins

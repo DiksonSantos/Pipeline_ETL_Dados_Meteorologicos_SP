@@ -1,0 +1,39 @@
+# INSTALAR O UV:
+curl -Ls https://astral.sh/uv/install.sh | sh
+
+$ source $HOME/.local/bin/env
+
+# Verifique;
+$ uv --version
+uv 0.11.14 (x86_64-unknown-linux-gnu)
+
+PARA NÃO PRECISAR RODAR SOURCE TODA VEZ
+ADICIONE O PATH PERMANENTEMENTE NO SEU ~/.bashrc:
+
+echo 'source $HOME/.local/bin/env' >> ~/.bashrc
+source ~/.bashrc
+
+
+# CRIAR UM PROJETO NOVO:
+uv init meu-projeto
+
+# CRIAR AMBIENTE VIRTUAL:
+uv venv
+
+# INSTALAR PACOTES:
+uv add pandas duckdb
+
+# Comparando com VirtualEnv;
+# Ao invés de:
+python -m venv .venv && pip install pandas
+
+# Você faz:
+uv venv && uv add pandas
+
+
+
+# RODAR UM SCRIPT:
+uv run main.py
+
+# GERENCIAR VERSÃO DO PYTHON:
+uv python install 3.12
